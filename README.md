@@ -8,15 +8,18 @@ Find out what changed, which download applies to your device and how to try a fe
 
 | Release | What to try |
 | --- | --- |
-| [TalkToAi Code 9.8.0](https://github.com/ResearchForumOnline/TalkToAi-Code/releases/tag/v9.8.0) | Test the local image engine before generating an image. Try **Type and listen** in AI Person or give Agent Zero a [one-click practice task](https://talktoai.org/talktoai-code/practice/). |
-| [Agent Zero for Android 1.8](https://github.com/ResearchForumOnline/talktoai-code-android/releases/tag/v1.8-android) | Check the notice when the app condenses repeated local replies. |
-| [ZERO ONE Desktop 8.6.0](https://github.com/ResearchForumOnline/ZERO-ONE-Desktop/releases/tag/v8.6.0) | Select an existing Fit 3 file and run it with the built-in CPU engine. |
-| [ZERO ONE Mobile 0.5.1](https://github.com/ResearchForumOnline/ZERO-ONE-Mobile/releases/tag/v0.5.1) | Inspect a V14 word offline under **Tools**, or try the [web app](https://talktoai.org/ZeroOne/app/). |
-| [ZChip Auto 0.3.1](https://github.com/ResearchForumOnline/ZChip/releases/tag/v0.3.1) | Check model download sizes in a portable Windows profile. Use the monitor for full verification. |
-| [OpenZero 7.4.0](https://github.com/ResearchForumOnline/OpenZero/releases/tag/v7.4.0) | Start a Linux node with an existing Fit 3 file. [Read the upgrade notes](systems/openzero.md) before switching models. |
-| [ZMath Code 0.1.9](https://github.com/ResearchForumOnline/ZMath-Code/releases/tag/v0.1.9) | Compare how ZMath and ZChip read the same signed V14 word. |
+| [TalkToAi Code 9.9.1](https://github.com/ResearchForumOnline/TalkToAi-Code/releases/tag/v9.9.1) | Choose **Code language → ZMath Code (.zm)** for a task. Try **Draw yourself offline**, interrupt a spoken reply or use the [practice slate](https://talktoai.org/talktoai-code/practice/) with PC Pilot. |
+| [Agent Zero for Android 1.9](https://github.com/ResearchForumOnline/talktoai-code-android/releases/tag/v1.9-android) | Ask for a short answer or a deliberate repetition. Local replies can condense accidental loops while preserving code and requested repeats. |
+| [ZERO ONE Desktop 8.7.0](https://github.com/ResearchForumOnline/ZERO-ONE-Desktop/releases/tag/v8.7.0) | Open **OpenZero → Inspect a V14 word**. Edit the two input values and weights to see the products and the total. |
+| [ZERO ONE Mobile 0.6.0](https://github.com/ResearchForumOnline/ZERO-ONE-Mobile/releases/tag/v0.6.0) | Use **Tools** to see how the same bits map to different signed values. Try the [web app](https://talktoai.org/ZeroOne/app/) before installing. |
+| [ZChip Auto 0.3.2](https://github.com/ResearchForumOnline/ZChip/releases/tag/v0.3.2) | Run the built-in guide without a separate model download. It uses less temporary memory when loading weights. |
+| [OpenZero 7.5.0](https://github.com/ResearchForumOnline/OpenZero/releases/tag/v7.5.0) | Fit 3 measures the prompt against your server’s available space and reserves room to reply. [Check the node offline](systems/openzero.md). |
+| [ZMath Code 0.1.11](https://github.com/ResearchForumOnline/ZMath-Code/releases/tag/v0.1.11) | Write a function once in ZMath and generate a Python, JavaScript or Kotlin module with `emit-host`. |
+| [FrontDeskAgent 0.3.0](https://github.com/ResearchForumOnline/FrontDeskAgent/releases/tag/v0.3.0) | Search business notes by distinct words. Try “parking?” and compare “car” with “card”. [See integration notes](systems/frontdeskagent.md). |
 
-[FrontDeskAgent 0.2.0](https://github.com/ResearchForumOnline/FrontDeskAgent/blob/main/CHANGELOG.md) can follow the model selected on an OpenZero node or use a model you choose. See [integration notes](systems/frontdeskagent.md).
+**What changed in the large model?** [SpectraMind-Q ZChip Fit 3](https://talktoai.org/research/spectramind-q-zchip-fit-3/) includes a free paper, a comparison of two scoring methods and a new test pair. Tuning attention added ten correct answers on 200 reused prompts. The simulated circuit scales added no further gain.
+
+[Try a free ZMath example](https://talktoai.org/knowledge/#sample) · [Train a small language model on a CPU with the US$1 2027 Collection](https://talktoai.org/knowledge/)
 
 ## Before updating
 

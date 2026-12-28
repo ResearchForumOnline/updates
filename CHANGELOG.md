@@ -4,6 +4,24 @@ Newest public-safe updates are listed first.
 
 ## 2026-12-28
 
+### ZMath Code across desktop, mobile and local services
+
+- [ZMath Code 0.1.11](https://github.com/ResearchForumOnline/ZMath-Code/releases/tag/v0.1.11) generates modules for Python, JavaScript and Kotlin. A packaged app can run those functions locally without starting another compiler. The native interface, browser and mobile layers keep their existing frameworks.
+- [TalkToAi Code 9.9.1](https://github.com/ResearchForumOnline/TalkToAi-Code/releases/tag/v9.9.1) adds a per-task ZMath option and a local compiler. In Act mode, create a .zm project. Open **Check or run .zm**, choose **score** and enter `[3, 2], [1465, 12382]`. The expected result is −23. [See setup and downloads](https://talktoai.org/talktoai-code/#api-update).
+- In AI Person, choose **Type and listen** to keep the microphone off. The playback clock now controls the timing of gaze, gestures and sleeves. The app checks outgoing speech for loops and can clarify uncertain words. **Interrupt** stops a reply. Recognition and model answers can still be wrong.
+- Ask **Draw yourself offline** for a locally rendered portrait. For an editable scene, use Act mode and ask for a Blender design. PC Pilot rechecks changed controls and stops after an uncertain result.
+- [Agent Zero for Android 1.9](https://github.com/ResearchForumOnline/talktoai-code-android/releases/tag/v1.9-android) checks repeated passages in local replies. Code and explicit requests for repetition stay intact. [Choose an APK](https://android.talktoai.org/) or [install from Google Play](https://play.google.com/store/apps/details?id=com.aistudio.talktoai.rfzqxk).
+- [ZERO ONE Desktop 8.7.0](https://github.com/ResearchForumOnline/ZERO-ONE-Desktop/releases/tag/v8.7.0) and [ZERO ONE Mobile 0.6.0](https://github.com/ResearchForumOnline/ZERO-ONE-Mobile/releases/tag/v0.6.0) add an interactive signed dot product. The V14 inspector explains why ZChip offset 16 and ZMath two’s complement can read a word differently.
+- [ZChip Auto 0.3.2](https://github.com/ResearchForumOnline/ZChip/releases/tag/v0.3.2) reduces temporary allocation for the local guide. Its decoder resumes normal decoding after a recoverable group and still stops at an unrecoverable word.
+- [OpenZero 7.5.0](https://github.com/ResearchForumOnline/OpenZero/releases/tag/v7.5.0) checks a Fit 3 prompt against the configured server slot before generation. [FrontDeskAgent 0.3.0](https://github.com/ResearchForumOnline/FrontDeskAgent/releases/tag/v0.3.0) ranks local notes by distinct matching words.
+
+### Research, comparison and practice
+
+- The free [SpectraMind-Q ZChip Fit 3](https://talktoai.org/research/spectramind-q-zchip-fit-3/) page links the [paper DOI](https://doi.org/10.5281/zenodo.25676708), model files, citations and a test pair. Compare equivalent answers and exact text before deciding which score fits your use case.
+- The [2027 Collection](https://talktoai.org/knowledge/) is a separate one-time US$1 download. It contains a CPU fine-tuning tutorial, six training runs, five studies and four offline labs. [Try an example for free](https://talktoai.org/knowledge/#sample).
+
+### Earlier releases on the same date
+
 ### Desktop chat, calls and computer use
 
 - [TalkToAi Code 9.8.0](https://github.com/ResearchForumOnline/TalkToAi-Code/releases/tag/v9.8.0) shows progress while ComfyUI starts. Use **Models → Media → Test local engine** to check the selected workflow without submitting an image.

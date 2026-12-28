@@ -2,6 +2,12 @@
 
 OpenZero runs models on a Linux node you control. It can serve a local chat panel and connected apps through an OpenAI-compatible API.
 
+## 7.5.0 · 28 December 2026
+
+[OpenZero 7.5.0](https://github.com/ResearchForumOnline/OpenZero/releases/tag/v7.5.0) uses a bundled ZMath module to budget room for a reply. It uses the prompt count from your local Fit 3 server and respects a smaller server slot. If the conversation no longer fits, the node asks you to shorten it and keeps the conversation history intact.
+
+From the node directory, run `python3 fit3_server.py --check-v14`. This verifies 1,024 signed input and weight pairs and a two-term score of −23 without downloading a model. [Read the Fit 3 setup guide](https://github.com/ResearchForumOnline/OpenZero/blob/v7.5.0/openzero/docs/FIT3.md).
+
 ## 7.4.0 · 28 December 2026
 
 [Release files](https://github.com/ResearchForumOnline/OpenZero/releases/tag/v7.4.0) · [Install or upgrade](https://github.com/ResearchForumOnline/OpenZero/blob/v7.4.0/openzero/docs/INSTALL.md) · [Fit 3 server guide](https://github.com/ResearchForumOnline/OpenZero/blob/v7.4.0/openzero/docs/FIT3.md)

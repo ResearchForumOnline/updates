@@ -2,6 +2,12 @@
 
 FrontDeskAgent is the self-hosted AI receptionist and customer-response project.
 
+## 0.3.0 · 28 December 2026
+
+[FrontDeskAgent 0.3.0](https://github.com/ResearchForumOnline/FrontDeskAgent/releases/tag/v0.3.0) ranks the latest 200 local notes and returns up to five results. Distinct matching words count first, then the title, tags and recency. Add tags for synonyms or spelling variants. The ranker recognises “parking?” as “parking” without matching “car” inside “card”.
+
+Try a test note about parking and a second note about card payments. Check each query before relying on the results. See the [OpenZero node update](openzero.md) for the local prompt budget.
+
 ## 0.2.0 · 28 December 2026
 
 [FrontDeskAgent](https://github.com/ResearchForumOnline/FrontDeskAgent) can follow the model selected in [OpenZero 7.4](openzero.md) or keep an explicitly chosen model. When a current node lists its models, FrontDeskAgent checks availability before sending a conversation. Older chat-only connections can report readiness as unknown.
