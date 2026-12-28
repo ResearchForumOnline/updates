@@ -4,6 +4,26 @@ Newest public-safe updates are listed first.
 
 ## 2026-12-28
 
+### Shorter introductions and more reliable controls
+
+- [TalkToAi Code 9.9.3](https://github.com/ResearchForumOnline/TalkToAi-Code/releases/tag/v9.9.3) checks for repeated introductions and closing offers before speaking. **Replay** follows the spoken answer, leaving command examples on screen. On Windows, you can end a call while generated WAV speech is playing and start another without waiting for the old audio buffer. System voices manage their own playback.
+- PC Pilot checks a field again after typing and reads a checkbox before changing it. A clock ticking on the page is no reason to repeat a click. Try the [practice slate](https://talktoai.org/talktoai-code/practice/).
+- [Agent Zero for Android 1.10](https://github.com/ResearchForumOnline/talktoai-code-android/releases/tag/v1.10-android) catches four matching short greetings at the start of a local reply. The check skips cloud replies, code examples and deliberate repeats. The direct edition compares version numbers with ZMath so it can recognize 1.10 as newer than 1.9. Google Play installations update through Play.
+
+### Search and signed values
+
+- [ZERO ONE Desktop 8.8.0](https://github.com/ResearchForumOnline/ZERO-ONE-Desktop/releases/tag/v8.8.0) finds commands even when the words are out of order. [ZERO ONE Mobile 0.7.0](https://github.com/ResearchForumOnline/ZERO-ONE-Mobile/releases/tag/v0.7.0) searches apps and help by multiple keywords offline.
+- In either V14 inspector, expand **Compare signed weights** and choose **Try cancellation**. Two different pairs of products add up to zero. Change **Input 1** to **2** to see the totals diverge. The inspector also remembers the original payload and highlights changes when you flip more than two bits.
+- [Quantumfied 1.1.0 preview 2](https://github.com/ResearchForumOnline/Quantumfied/releases/tag/v1.1.0-preview.2) adds a packed bytes view for **ZChip Mind**. The offline lab checks the row length, padding and V14 words before calculating with up to 16 signed inputs.
+
+### Local projects and services
+
+- [ZMath Code 0.1.12](https://github.com/ResearchForumOnline/ZMath-Code/releases/tag/v0.1.12) adds Go to `emit-host`. Python, JavaScript, Kotlin and Go can use read-only vectors with `dot` and `zdot`. In TalkToAi Code, choose **More → New ZMath Code task** to use the bundled compiler.
+- [ZChip Auto 0.3.3](https://github.com/ResearchForumOnline/ZChip/releases/tag/v0.3.3) waits for two CPU readings at or below 70% after a busy reading. A missing reading keeps checks paused. Windows also checks the age of saved results, file sizes and recovery records before reuse.
+- [OpenZero 7.5.1](https://github.com/ResearchForumOnline/OpenZero/releases/tag/v7.5.1) preserves instructions and the newest local Ollama request, removes whole older exchanges when needed and includes uploaded text once. The download again includes the Voice skill.
+- The [AgentZERO 1.2.0 source verifier](https://github.com/ResearchForumOnline/AgentZERO/tree/006a55d3b0d395700e04cf00da6d87f70209023e) checks packaged ZMath and Voice files against the OpenZero release version. Run `python verify_openzero.py DOWNLOAD_FOLDER --min-version 7.5.1` with the folder containing the installer, runtime ZIP and both checksums.
+- [FrontDeskAgent 0.3.1](https://github.com/ResearchForumOnline/FrontDeskAgent/releases/tag/v0.3.1) checks for accidental repeats of one to three sentences within a reply. The check runs locally and preserves different numbers, quoted text and requests to repeat a message.
+
 ### Three questions for Agent Zero
 
 [TalkToAi Code 9.9.2](https://github.com/ResearchForumOnline/TalkToAi-Code/releases/tag/v9.9.2) separates the assistant’s introduction, the selected language model and the tools available in chat. In AI Person, try “Tell me about yourself and what you can do.” Both characters can answer this short follow-up locally. Either character can still repeat an idea in a longer conversation.
