@@ -8,7 +8,7 @@ Find out what changed, which download applies to your device and how to try a fe
 
 | Release | What to try |
 | --- | --- |
-| [TalkToAi Code 9.9.1](https://github.com/ResearchForumOnline/TalkToAi-Code/releases/tag/v9.9.1) | Choose **Code language → ZMath Code (.zm)** for a task. Try **Draw yourself offline**, interrupt a spoken reply or use the [practice slate](https://talktoai.org/talktoai-code/practice/) with PC Pilot. |
+| [TalkToAi Code 9.9.2](https://github.com/ResearchForumOnline/TalkToAi-Code/releases/tag/v9.9.2) | Ask “Who are you?” followed by “What LLM are you?” for two different answers. Choose **Code language → ZMath Code (.zm)** for a task. Try **Draw yourself offline**, interrupt a spoken reply or use the [practice slate](https://talktoai.org/talktoai-code/practice/) with PC Pilot. |
 | [Agent Zero for Android 1.9](https://github.com/ResearchForumOnline/talktoai-code-android/releases/tag/v1.9-android) | Ask for a short answer or a deliberate repetition. Local replies can condense accidental loops while preserving code and requested repeats. |
 | [ZERO ONE Desktop 8.7.0](https://github.com/ResearchForumOnline/ZERO-ONE-Desktop/releases/tag/v8.7.0) | Open **OpenZero → Inspect a V14 word**. Edit the two input values and weights to see the products and the total. |
 | [ZERO ONE Mobile 0.6.0](https://github.com/ResearchForumOnline/ZERO-ONE-Mobile/releases/tag/v0.6.0) | Use **Tools** to see how the same bits map to different signed values. Try the [web app](https://talktoai.org/ZeroOne/app/) before installing. |

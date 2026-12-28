@@ -4,6 +4,10 @@ Newest public-safe updates are listed first.
 
 ## 2026-12-28
 
+### Three questions for Agent Zero
+
+[TalkToAi Code 9.9.2](https://github.com/ResearchForumOnline/TalkToAi-Code/releases/tag/v9.9.2) separates the assistant’s introduction, the selected language model and the tools available in chat. In AI Person, try “Tell me about yourself and what you can do.” Both characters can answer this short follow-up locally. Either character can still repeat an idea in a longer conversation.
+
 ### ZMath Code across desktop, mobile and local services
 
 - [ZMath Code 0.1.11](https://github.com/ResearchForumOnline/ZMath-Code/releases/tag/v0.1.11) generates modules for Python, JavaScript and Kotlin. A packaged app can run those functions locally without starting another compiler. The native interface, browser and mobile layers keep their existing frameworks.
