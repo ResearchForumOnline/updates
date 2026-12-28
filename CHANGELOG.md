@@ -20,7 +20,7 @@ Newest public-safe updates are listed first.
 
 ### Signed V14 examples
 
-- [ZERO ONE Mobile 0.5.0](https://github.com/ResearchForumOnline/ZERO-ONE-Mobile/releases/tag/v0.5.0) and Desktop 8.6.0 include offline word inspectors. Mobile also confirms note saves and keeps unsaved text visible if a save fails.
+- [ZERO ONE Mobile 0.5.1](https://github.com/ResearchForumOnline/ZERO-ONE-Mobile/releases/tag/v0.5.1) and Desktop 8.6.0 include offline word inspectors. Mobile also confirms note saves and keeps unsaved text visible if a save fails.
 - [ZMath Code 0.1.9](https://github.com/ResearchForumOnline/ZMath-Code/releases/tag/v0.1.9) adds signed V14 diagnostics. Try `zmath v14 inspect 3629` or type `/v14 inspect 3629` in TalkToAi Code. The word means **0** under ZMath and **−16** under ZChip. The reading depends on the signed convention.
 
 ### Guides and research

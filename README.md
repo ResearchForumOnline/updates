@@ -11,7 +11,7 @@ Find out what changed, which download applies to your device and how to try a fe
 | [TalkToAi Code 9.8.0](https://github.com/ResearchForumOnline/TalkToAi-Code/releases/tag/v9.8.0) | Test the local image engine before generating an image. Try **Type and listen** in AI Person or give Agent Zero a [one-click practice task](https://talktoai.org/talktoai-code/practice/). |
 | [Agent Zero for Android 1.8](https://github.com/ResearchForumOnline/talktoai-code-android/releases/tag/v1.8-android) | Check the notice when the app condenses repeated local replies. |
 | [ZERO ONE Desktop 8.6.0](https://github.com/ResearchForumOnline/ZERO-ONE-Desktop/releases/tag/v8.6.0) | Select an existing Fit 3 file and run it with the built-in CPU engine. |
-| [ZERO ONE Mobile 0.5.0](https://github.com/ResearchForumOnline/ZERO-ONE-Mobile/releases/tag/v0.5.0) | Inspect a V14 word offline under **Tools**, or try the [web app](https://talktoai.org/ZeroOne/app/). |
+| [ZERO ONE Mobile 0.5.1](https://github.com/ResearchForumOnline/ZERO-ONE-Mobile/releases/tag/v0.5.1) | Inspect a V14 word offline under **Tools**, or try the [web app](https://talktoai.org/ZeroOne/app/). |
 | [ZChip Auto 0.3.1](https://github.com/ResearchForumOnline/ZChip/releases/tag/v0.3.1) | Check model download sizes in a portable Windows profile. Use the monitor for full verification. |
 | [OpenZero 7.4.0](https://github.com/ResearchForumOnline/OpenZero/releases/tag/v7.4.0) | Start a Linux node with an existing Fit 3 file. [Read the upgrade notes](systems/openzero.md) before switching models. |
 | [ZMath Code 0.1.9](https://github.com/ResearchForumOnline/ZMath-Code/releases/tag/v0.1.9) | Compare how ZMath and ZChip read the same signed V14 word. |
