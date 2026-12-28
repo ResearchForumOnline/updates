@@ -2,6 +2,31 @@
 
 Newest public-safe updates are listed first.
 
+## 2026-12-28
+
+### Desktop chat, calls and computer use
+
+- [TalkToAi Code 9.8.0](https://github.com/ResearchForumOnline/TalkToAi-Code/releases/tag/v9.8.0) shows progress while ComfyUI starts. Use **Models → Media → Test local engine** to check the selected workflow without submitting an image.
+- AI Person can play a typed question’s answer with the microphone off. It can retry a repeated reply and stop old speech when a call ends or the speaker changes.
+- On Windows, PC Pilot requires a fresh preview for a point click and limits desktop input to one action per model turn. It reports when the result is uncertain. Try the [film slate](https://talktoai.org/talktoai-code/practice/) and compare the reported reel ID with the one on screen.
+- [Agent Zero 1.8 for Android](https://github.com/ResearchForumOnline/talktoai-code-android/releases/tag/v1.8-android) waits when local replies arrive faster than the screen can display them. It can condense repeated passages and shows a notice when it does so. This change applies to local replies.
+
+### Using one Fit 3 download
+
+- [ZERO ONE Desktop 8.6.0](https://github.com/ResearchForumOnline/ZERO-ONE-Desktop/releases/tag/v8.6.0) verifies an existing Fit 3 GGUF before starting the CPU engine. Select the file again next session. This option needs at least 16 GB of RAM, with 32 GB or more recommended.
+- [OpenZero 7.4.0](https://github.com/ResearchForumOnline/OpenZero/releases/tag/v7.4.0) supports a separate local llama.cpp server. New Linux nodes can select Fit 3 with `--large` and supply the file separately. Standard installs keep Ministral. Updates preserve the selected model. See [setup and migration](systems/openzero.md).
+- [FrontDeskAgent 0.2.0](https://github.com/ResearchForumOnline/FrontDeskAgent/blob/main/CHANGELOG.md) checks a current OpenZero node for the selected model before sending a conversation. [Read the integration changes](systems/frontdeskagent.md).
+- [ZChip Auto 0.3.1](https://github.com/ResearchForumOnline/ZChip/releases/tag/v0.3.1) can inspect a portable TalkToAi Code profile on Windows. The `talk-models` command compares byte counts. **Model recovery → Check models** requests a full check. Keep a separate backup.
+
+### Signed V14 examples
+
+- [ZERO ONE Mobile 0.5.0](https://github.com/ResearchForumOnline/ZERO-ONE-Mobile/releases/tag/v0.5.0) and Desktop 8.6.0 include offline word inspectors. Mobile also confirms note saves and keeps unsaved text visible if a save fails.
+- [ZMath Code 0.1.9](https://github.com/ResearchForumOnline/ZMath-Code/releases/tag/v0.1.9) adds signed V14 diagnostics. Try `zmath v14 inspect 3629` or type `/v14 inspect 3629` in TalkToAi Code. The word means **0** under ZMath and **−16** under ZChip. The reading depends on the signed convention.
+
+### Guides and research
+
+The [first-run guide](https://talktoai.org/first-run/) explains small and large model choices. Its browser check compares the file name and size locally. Let the app verify the contents. The [Fit 3 study](https://talktoai.org/fit-3/#study) and [public research library](https://talktoai.org/research/) are free to read. The separate [Research Archive, Volume 01](https://talktoai.org/knowledge/) offers four working papers with code and test data for US$1. [Read a free example](https://talktoai.org/knowledge/#sample).
+
 ## 2026-07-09
 
 ### CallChat Q Call Sales and GitHub Boundary

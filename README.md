@@ -1,51 +1,35 @@
-# TalkToAI Public Updates
+# TalkToAi release history
 
-Public-safe update history for the TalkToAI ecosystem.
+Find out what changed, which download applies to your device and how to try a feature. The [changelog](CHANGELOG.md) keeps the newest entries first. Each app publishes its own downloads.
 
-This repository tracks user-facing progress across TalkToAI, ZeroThink, OpenZero, CallChat, FrontDeskAgent, FreeWebPanel, ZSEC, QuantumEncryption1, docs, manuals, public agents, and research workflows.
+[First local chat](https://talktoai.org/first-run/) · [Project hub](https://github.com/ResearchForumOnline/ZEROtalktoai) · [Downloads](https://talktoai.org/downloads/) · [Support](https://talktoai.org/support/)
 
-It is intentionally written for users, reviewers, developers, operators, partners, and supporters. It is not a server operations log and it does not publish private implementation material.
+## December 2026
 
-## Latest Highlights
+| Release | What to try |
+| --- | --- |
+| [TalkToAi Code 9.8.0](https://github.com/ResearchForumOnline/TalkToAi-Code/releases/tag/v9.8.0) | Test the local image engine before generating an image. Try **Type and listen** in AI Person or give Agent Zero a [one-click practice task](https://talktoai.org/talktoai-code/practice/). |
+| [Agent Zero for Android 1.8](https://github.com/ResearchForumOnline/talktoai-code-android/releases/tag/v1.8-android) | Check the notice when the app condenses repeated local replies. |
+| [ZERO ONE Desktop 8.6.0](https://github.com/ResearchForumOnline/ZERO-ONE-Desktop/releases/tag/v8.6.0) | Select an existing Fit 3 file and run it with the built-in CPU engine. |
+| [ZERO ONE Mobile 0.5.0](https://github.com/ResearchForumOnline/ZERO-ONE-Mobile/releases/tag/v0.5.0) | Inspect a V14 word offline under **Tools**, or try the [web app](https://talktoai.org/ZeroOne/app/). |
+| [ZChip Auto 0.3.1](https://github.com/ResearchForumOnline/ZChip/releases/tag/v0.3.1) | Check model download sizes in a portable Windows profile. Use the monitor for full verification. |
+| [OpenZero 7.4.0](https://github.com/ResearchForumOnline/OpenZero/releases/tag/v7.4.0) | Start a Linux node with an existing Fit 3 file. [Read the upgrade notes](systems/openzero.md) before switching models. |
+| [ZMath Code 0.1.9](https://github.com/ResearchForumOnline/ZMath-Code/releases/tag/v0.1.9) | Compare how ZMath and ZChip read the same signed V14 word. |
 
-- CallChat public GitHub now includes Q Call secure-comms license docs, buyer guidance, sales-nurture agent wording, and a safe license-page template.
-- Q Call is documented publicly as USD $55/month or USD $550/year for unlimited users on one approved public server IP, with the buy/capture route at https://callchat.org/license/.
-- Public website agents were moved away from static fallback copy toward OpenZero-backed answers.
-- A fast public model lane was added for website chat so CallChat, TalkToAI, FrontDeskAgent, and QuantumEncryption1 can answer normal visitor questions without feeling frozen.
-- OpenZero keeps a deeper model lane for heavier reasoning while lighter public prompts use a smaller CPU-friendly route.
-- Voicebox and browser speech work was expanded so site visitors can speak with AI guides and hear replies where enabled.
-- CallChat was expanded as a Matrix-compatible sovereign messenger with Element compatibility, Zero Bot, Shield documentation, licensing pages, and self-hosting docs.
-- CallChat public docs now separate standard free Matrix chat from optional ZMath / Shield licensing.
-- ZeroThink Research Paper Creator gained a safer literature and evidence workflow lane for survey expansion, claim/evidence graphs, provenance, and auditable paper drafting.
-- QuantumEncryption1 gained a quantum-ready evidence and provenance workflow page, paper-creator route, agent improvements, and UI fixes.
-- FrontDeskAgent gained a model-backed live receptionist demo path instead of a repeated fixed response.
-- FreeWebPanel, ZSEC, docs, manuals, PDFs, and GitHub readmes were improved for clearer product discovery.
+[FrontDeskAgent 0.2.0](https://github.com/ResearchForumOnline/FrontDeskAgent/blob/main/CHANGELOG.md) can follow the model selected on an OpenZero node or use a model you choose. See [integration notes](systems/frontdeskagent.md).
 
-## Public Links
+## Before updating
 
-- TalkToAI: https://talktoai.org/
-- TalkToAI Docs: https://docs.talktoai.org/
-- ZeroThink: https://zerothink.talktoai.org/
-- OpenZero: https://openzero.talktoai.org/
-- OpenZero GitHub: https://github.com/ResearchForumOnline/OpenZero
-- CallChat: https://callchat.org/
-- CallChat Q Call License: https://callchat.org/license/
-- CallChat GitHub: https://github.com/ResearchForumOnline/CallChat
-- FrontDeskAgent: https://frontdeskagent.online/
-- FrontDeskAgent GitHub: https://github.com/ResearchForumOnline/FrontDeskAgent
-- FreeWebPanel: https://freewebpanel.com/
-- ZSEC GitHub: https://github.com/ResearchForumOnline/ZSEC
-- QuantumEncryption1: https://quantumencryption1.com/
-- Research GitHub: https://github.com/ResearchForumOnline/research
+- Check the app version and device type. Microsoft Store, Google Play and direct GitHub downloads can update on different schedules.
+- Keep a copy of important files. Follow the setup notes for your current edition and compare downloaded files with the published checksums.
+- Read [the first-run guide](https://talktoai.org/first-run/#reuse) before downloading a second copy of the 30.13 GB Fit 3 model.
 
-## Repository Map
+## Earlier work and references
 
-- `CHANGELOG.md` - newest public-safe updates first.
-- `SECURITY-BOUNDARY.md` - what must not be published here.
-- `docs/public-agent-routing.md` - public explanation of the OpenZero-backed website agents.
-- `docs/release-checklist.md` - repeatable GitHub release hygiene checklist.
-- `docs/public-links.md` - ecosystem link index.
-- `systems/` - system-by-system public update notes.
+- [July 2026 updates](CHANGELOG.md#2026-07-09) cover CallChat, website assistants, deployment and other projects. Dated prices and links describe those earlier releases.
+- [Public links](docs/public-links.md) list current project pages, research and documentation.
+- [System notes](systems/) and [public agent routing](docs/public-agent-routing.md) explain earlier changes by project.
+- [Release checklist](docs/release-checklist.md) and [publication boundaries](SECURITY-BOUNDARY.md) cover contributions to this repository.
 
 ## Public Release Boundary
 

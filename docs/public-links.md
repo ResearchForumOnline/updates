@@ -1,22 +1,28 @@
-# Public Links
+# Project links
 
-## Main Sites
+Start with the [first-run guide](https://talktoai.org/first-run/) to choose a model. Use the [dated changelog](../CHANGELOG.md) for a specific version. The download links below point to each project’s latest published GitHub release.
 
-- TalkToAI: https://talktoai.org/
-- Docs: https://docs.talktoai.org/
-- ZeroThink: https://zerothink.talktoai.org/
-- OpenZero: https://openzero.talktoai.org/
-- CallChat: https://callchat.org/
-- CallChat Q Call License: https://callchat.org/license/
-- FrontDeskAgent: https://frontdeskagent.online/
-- FreeWebPanel: https://freewebpanel.com/
-- QuantumEncryption1: https://quantumencryption1.com/
+## Apps and tools
 
-## GitHub
+| Project | Setup | Downloads |
+| --- | --- | --- |
+| TalkToAi Code | [Desktop](https://talktoai.org/talktoai-code/) · [Practice task](https://talktoai.org/talktoai-code/practice/) | [Windows, macOS and Linux](https://github.com/ResearchForumOnline/TalkToAi-Code/releases/latest) |
+| Agent Zero | [Android setup](https://android.talktoai.org/#setup) | [Android APKs](https://github.com/ResearchForumOnline/talktoai-code-android/releases/latest) |
+| ZERO ONE | [Pick an edition](https://talktoai.org/ZeroOne/install/) · [Web app](https://talktoai.org/ZeroOne/app/) | [Desktop](https://github.com/ResearchForumOnline/ZERO-ONE-Desktop/releases/latest) · [Mobile](https://github.com/ResearchForumOnline/ZERO-ONE-Mobile/releases/latest) |
+| ZChip Auto | [Local model checks](https://talktoai.org/zchip/) | [ZChip](https://github.com/ResearchForumOnline/ZChip/releases/latest) |
+| OpenZero | [Linux setup](https://github.com/ResearchForumOnline/OpenZero/blob/main/openzero/docs/INSTALL.md) · [Fit 3](https://github.com/ResearchForumOnline/OpenZero/blob/main/openzero/docs/FIT3.md) | [OpenZero](https://github.com/ResearchForumOnline/OpenZero/releases/latest) |
+| ZMath Code | [Language and examples](https://talktoai.org/zmath-code/) | [Compiler and extension](https://github.com/ResearchForumOnline/ZMath-Code/releases/latest) |
 
-- OpenZero: https://github.com/ResearchForumOnline/OpenZero
-- CallChat: https://github.com/ResearchForumOnline/CallChat
-- FrontDeskAgent: https://github.com/ResearchForumOnline/FrontDeskAgent
-- ZSEC: https://github.com/ResearchForumOnline/ZSEC
-- Research: https://github.com/ResearchForumOnline/research
-- Updates: https://github.com/ResearchForumOnline/updates
+## Guides and research
+
+[TalkToAi](https://talktoai.org/) · [Project hub](https://github.com/ResearchForumOnline/ZEROtalktoai) · [Documentation](https://talktoai.org/docs/) · [Support](https://talktoai.org/support/)
+
+- [SpectraMind Q ZChip Fit 3 model files](https://talktoai.org/fit-3/#files)
+- [Public research library](https://talktoai.org/research/) and [research repository](https://github.com/ResearchForumOnline/research)
+- [Research Archive, Volume 01](https://talktoai.org/knowledge/) and [free example](https://talktoai.org/knowledge/#sample)
+
+## More projects
+
+[ZeroThink](https://github.com/ResearchForumOnline/ZeroThink) · [CallChat](https://github.com/ResearchForumOnline/CallChat) · [FrontDeskAgent](https://github.com/ResearchForumOnline/FrontDeskAgent) · [FreeWebPanel](https://github.com/ResearchForumOnline/FreeWebPanel) · [ZSEC](https://github.com/ResearchForumOnline/ZSEC)
+
+For the earlier service addresses, see the [July 2026 link list](https://github.com/ResearchForumOnline/updates/blob/8c4e2059a416623846ad5633a532fa2fdb2e26ab/docs/public-links.md). Some addresses and offers have since changed.
