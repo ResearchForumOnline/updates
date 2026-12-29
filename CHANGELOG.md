@@ -2,7 +2,43 @@
 
 Newest public-safe updates are listed first.
 
+## 2026-12-29
+
+### Calls and computer use
+
+[TalkToAi Code 9.9.9](https://github.com/ResearchForumOnline/TalkToAi-Code/releases/tag/v9.9.9) can remove an introduction repeated at the end of a new answer in AI Person and Agent Zero calls. It preserves requested repetitions and quotes. A call can prepare an opening while the model finishes, then discard pending audio if interrupted. Startup time still depends on the model, voice and system load.
+
+- ZMath Code mixes audio channels, resamples recordings and checks for quiet input before local transcription. The source kit includes the WAV header needed to build the same native routine. A portable implementation remains available.
+- Desktop controls check for cancellation and time limits during window inspection, scrolling and waits. A late result is discarded. Try a harmless task on the [practice slate](https://talktoai.org/talktoai-code/practice/).
+
+### A game and a 3D design from the command line
+
+[ZMath Code 0.1.15](https://github.com/ResearchForumOnline/ZMath-Code/releases/tag/v0.1.15) includes Orbit Spritz, the Quarta vase designer and a camera and collision example called Crossing. With `zmath` on your command path, start a game in a fresh folder.
+
+```text
+zmath new game MyRun
+zmath play MyRun
+```
+
+Press **Space** to start. In `orbit.zm`, change `let speed = 8 + next // 6` to `let speed = 8 + next // 4`. Save and reload to make later gates arrive faster. Stop the preview with **Ctrl+C** and run `zmath bundle MyRun -o Orbit.html` to make a self-contained page. Only preview projects you trust.
+
+For a design, run `zmath new design MyVase` followed by `zmath play MyVase`. Choose **Export model** to save an STL or OBJ in millimetres. Check the scale and wall thickness in your slicer before printing. These examples use ZMath for rules and geometry, with browser drawing and input. Native projects can read tightly packed V14 words through the read-only `v14le` binding.
+
+### Local model checks and worker limits
+
+- [ZChip Auto 0.3.6](https://github.com/ResearchForumOnline/ZChip/releases/tag/v0.3.6) can pause a large automatic model check on Windows when you start working or CPU load rises. Pausing can extend the check. **Ask ZChip Mind → Exact counts** shows ten monitor readings. Repeated scans count again. The separate two-prompt CPU example in the source is an experiment for developers.
+- [OpenZero 7.6.1](https://github.com/ResearchForumOnline/OpenZero/releases/tag/v7.6.1) uses the smallest available positive CPU count reported by the machine, process and affinity checks for local worker planning. A process restricted to two CPUs now plans two workers even if you request eight. Compare `python fit3_server.py --plan --cpu` with `python fit3_server.py --plan --cpu --threads 1` in the node folder. Both commands leave settings and model files untouched.
+
 ## 2026-12-28
+
+### Mobile, desktop and local services
+
+- [Agent Zero for Android 1.11](https://github.com/ResearchForumOnline/talktoai-code-android/releases/tag/v1.11-android) keeps recent exchanges together in long local chats. The Models screen warns if a larger model may exceed available memory. Play installations and direct APKs update separately.
+- [ZERO ONE Desktop 8.9.0](https://github.com/ResearchForumOnline/ZERO-ONE-Desktop/releases/tag/v8.9.0) checks the model’s memory needs and reply budget, then sends the same messages it checked even if you edit the conversation during loading. A retry protects a partial download when the server returns the full file.
+- [ZERO ONE Mobile 0.8.0](https://github.com/ResearchForumOnline/ZERO-ONE-Mobile/releases/tag/v0.8.0) gives you a chance to retry or copy a note after a failed save. Repeated taps on **Check services** share a single reachability check.
+- [FrontDeskAgent 0.4.0](https://github.com/ResearchForumOnline/FrontDeskAgent/releases/tag/v0.4.0) selects complete business notes within a 6,000-character limit. Long spoken replies stop at a boundary within 5,000 characters and report the cut.
+- [Quantumfied 1.1.0 preview 3](https://github.com/ResearchForumOnline/Quantumfied/releases/tag/v1.1.0-preview.3) uses ZMath Code to calculate the 72 positions on its phase dial. Editing a setting clears old results. The offline simulator checks sample totals and V14 words before export.
+- The [AgentZERO 1.3.0 verifier](https://github.com/ResearchForumOnline/AgentZERO/tree/7724d1f098415733d4e2e36e8f7d059da6d891ff) checks archive entry counts and expanded sizes before reading file contents. It also checks the OpenZero release version and required files.
 
 ### Shorter introductions and more reliable controls
 

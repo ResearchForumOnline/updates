@@ -6,21 +6,28 @@ Find out what changed, which download applies to your device and how to try a fe
 
 ## December 2026
 
+### Updated on 29 December
+
 | Release | What to try |
 | --- | --- |
-| [TalkToAi Code 9.9.3](https://github.com/ResearchForumOnline/TalkToAi-Code/releases/tag/v9.9.3) | In AI Person, choose **Type and listen**. Ask “Who are you?” then “What can you do?” Try **Replay** or test PC Pilot on the [practice slate](https://talktoai.org/talktoai-code/practice/). |
-| [Agent Zero for Android 1.10](https://github.com/ResearchForumOnline/talktoai-code-android/releases/tag/v1.10-android) | If a local reply starts with “I’m Agent Zero.” four times, the app keeps one copy and shows a notice. You can still ask for repetition. |
-| [ZERO ONE Desktop 8.8.0](https://github.com/ResearchForumOnline/ZERO-ONE-Desktop/releases/tag/v8.8.0) | Press **Ctrl+K** or **⌘K** and type **pilot browser** to find Browser Pilot. Search for **V 14** in the local workspace to inspect a word. |
-| [ZERO ONE Mobile 0.7.0](https://github.com/ResearchForumOnline/ZERO-ONE-Mobile/releases/tag/v0.7.0) | Search **Apps** for **Fit3 voice**. In **Tools**, open **Compare signed weights** and choose **Try cancellation**. [Open the web app](https://talktoai.org/ZeroOne/app/). |
-| [ZChip Auto 0.3.3](https://github.com/ResearchForumOnline/ZChip/releases/tag/v0.3.3) | Choose **Check models** to request a full pass. If the CPU is busy, the monitor explains the wait. |
-| [OpenZero 7.5.1](https://github.com/ResearchForumOnline/OpenZero/releases/tag/v7.5.1) | Check the packaged skill catalog for **Voice**. In long local Ollama chats, OpenZero keeps recent exchanges together and reports how many older turns it omitted. |
-| [ZMath Code 0.1.12](https://github.com/ResearchForumOnline/ZMath-Code/releases/tag/v0.1.12) | Use `emit-host` to generate a module for Go, Python, JavaScript or Kotlin. All four accept read-only integer vectors. |
-| [FrontDeskAgent 0.3.1](https://github.com/ResearchForumOnline/FrontDeskAgent/releases/tag/v0.3.1) | Ask for two appointment times. The receptionist can condense accidental repeats in one answer while keeping different times and follow-up questions. |
+| [TalkToAi Code 9.9.9](https://github.com/ResearchForumOnline/TalkToAi-Code/releases/tag/v9.9.9) | In an AI Person or Agent Zero call, ask a follow-up question. The call can drop a repeated introduction while keeping your new answer. Try asking for a deliberate repeat, too. |
+| [ZMath Code 0.1.15](https://github.com/ResearchForumOnline/ZMath-Code/releases/tag/v0.1.15) | Create a game with `zmath new game MyRun`, then run `zmath play MyRun`. Press **Space** to start. For a 3D design, use `zmath new design MyVase` and export an STL or OBJ. |
+| [ZChip Auto 0.3.6](https://github.com/ResearchForumOnline/ZChip/releases/tag/v0.3.6) | Open **Ask ZChip Mind → Exact counts** to compare damaged, recovered and rejected words. A recovered word is a correction in memory. File restorations have a separate count. |
+| [OpenZero 7.6.1](https://github.com/ResearchForumOnline/OpenZero/releases/tag/v7.6.1) | In the node folder run `python fit3_server.py --plan --cpu`. See how many CPUs are available and how many workers the model would use, without loading it. |
 
-### Preview and source tools
+### Also available
 
-- [Quantumfied 1.1.0 preview 2](https://github.com/ResearchForumOnline/Quantumfied/releases/tag/v1.1.0-preview.2) runs offline in a browser with WebAssembly. Open `Quantumfied.html`, then **V14 weights → ZChip Mind** to inspect packed bytes.
-- The [AgentZERO 1.2.0 source verifier](https://github.com/ResearchForumOnline/AgentZERO/tree/006a55d3b0d395700e04cf00da6d87f70209023e) checks an OpenZero download folder offline. It can flag missing ZMath or Voice files before installation.
+| Release | What to try |
+| --- | --- |
+| [Agent Zero for Android 1.11](https://github.com/ResearchForumOnline/talktoai-code-android/releases/tag/v1.11-android) | Open **Models** for a memory hint before loading a larger model. The full APK includes the offline starter. The small APK downloads it on request. |
+| [ZERO ONE Desktop 8.9.0](https://github.com/ResearchForumOnline/ZERO-ONE-Desktop/releases/tag/v8.9.0) | Use the lightweight Gemma4 E2B model or point the app at your existing SpectraMind Q ZChip Fit 3 file. The app checks available resources before generation. |
+| [ZERO ONE Mobile 0.8.0](https://github.com/ResearchForumOnline/ZERO-ONE-Mobile/releases/tag/v0.8.0) | Press **Back** on Android or **Escape** on a keyboard to close one layer. The app checks whether your note has finished saving before you leave. |
+| [FrontDeskAgent 0.4.0](https://github.com/ResearchForumOnline/FrontDeskAgent/releases/tag/v0.4.0) | Try a fictional customer enquiry. Automatic routing checks eligible engines in order. You can also select one engine explicitly. |
+| [Quantumfied 1.1.0 preview 3](https://github.com/ResearchForumOnline/Quantumfied/releases/tag/v1.1.0-preview.3) | Open `Quantumfied.html` offline in a browser with WebAssembly. Change the event count and watch the phase arrow move. The simulator runs on your CPU. |
+
+### Check an OpenZero download
+
+The [AgentZERO 1.3.0 source verifier](https://github.com/ResearchForumOnline/AgentZERO/tree/7724d1f098415733d4e2e36e8f7d059da6d891ff) checks the installer, archive and checksums without running the installer. Save the files from one release together. Run `python verify_openzero.py DOWNLOAD_FOLDER --min-version 7.6.1` from the verifier folder, replacing `DOWNLOAD_FOLDER` with the path to those files.
 
 ### Research and examples
 
