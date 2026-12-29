@@ -17,6 +17,7 @@ Start with the [first-run guide](https://talktoai.org/first-run/) to choose a mo
 
 [TalkToAi](https://talktoai.org/) · [Project hub](https://github.com/ResearchForumOnline/ZEROtalktoai) · [Documentation](https://talktoai.org/docs/) · [Support](https://talktoai.org/support/)
 
+- [ZChip adaptive worker study](https://github.com/ResearchForumOnline/research/tree/main/papers/zchip-adaptive-workers-1.0)
 - [SpectraMind-Q ZChip Fit 3](https://talktoai.org/research/spectramind-q-zchip-fit-3/) · [Zenodo](https://doi.org/10.5281/zenodo.25676708) · [Academia.edu](https://www.academia.edu/184978476/SpectraMind_Q_ZChip_Fit_3)
 
 - [SpectraMind-Q ZChip Fit 3 model files](https://talktoai.org/fit-3/#files)

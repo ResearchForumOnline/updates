@@ -4,6 +4,32 @@ Newest public-safe updates are listed first.
 
 ## 2026-12-29
 
+### ZIPs that adapt to your workload
+
+[ZChip Auto 0.3.7](https://github.com/ResearchForumOnline/ZChip/releases/tag/v0.3.7) adds **Create verified ZIPs** to the Windows x64 tray. Choose one to eight local files. ZChip reads back each archive and checks its contents and CRC before saving it beside the original. If a later file fails, earlier verified ZIPs stay in place.
+
+Automatic mode usually uses two or four software workers. Small jobs can use one. On a long job with enough capacity, ZChip can compare four, six and four workers. It keeps six only if throughput beats both four-worker runs and the CPU cost and delay checks pass. The limit applies to this compression job. Read the [adaptive worker study](https://github.com/ResearchForumOnline/research/tree/main/papers/zchip-adaptive-workers-1.0) for the experiments and limitations.
+
+### Voice startup and screenshot checks
+
+[TalkToAi Code 9.9.10](https://github.com/ResearchForumOnline/TalkToAi-Code/releases/tag/v9.9.10) can prepare parts of the local Kokoro voice in parallel on multicore computers. In AI Person or Agent Zero, open **Call tools** to warm up the model and voice before calling. The wait still depends on the selected model and current load.
+
+- PC Pilot counts the time spent capturing and saving a screenshot toward its 30-second click limit. Moving the target window or stopping the action during the final check invalidates the screenshot.
+- Type `/zchip auto` by itself in Chat to see the number of logical processors and a local guide to ZIP workers. The command leaves files and settings alone. Use the separate ZChip Auto app to create archives.
+
+### A native game with editable ZMath code
+
+[ZMath Code 0.1.16](https://github.com/ResearchForumOnline/ZMath-Code/releases/tag/v0.1.16) includes Aster Run, a hover race through crystal islands. Start with a fresh folder. The first two commands need only ZMath. Building the game also requires a trusted local C17 compiler such as Zig.
+
+```powershell
+zmath new racer MyFlight
+zmath native-game MyFlight --check
+zmath native-game MyFlight -o Aster.exe
+.\Aster.exe --glow
+```
+
+On Windows, press **Space** to start and **Tab** to switch between perspective and overhead views. Collect mint diamonds and avoid red barriers. The project README covers replay checks and frame export on Windows, Linux and macOS. The separate `zmath new schedule Lab` example lets you explore V14 worker decisions on sample data.
+
 ### Calls and computer use
 
 [TalkToAi Code 9.9.9](https://github.com/ResearchForumOnline/TalkToAi-Code/releases/tag/v9.9.9) can remove an introduction repeated at the end of a new answer in AI Person and Agent Zero calls. It preserves requested repetitions and quotes. A call can prepare an opening while the model finishes, then discard pending audio if interrupted. Startup time still depends on the model, voice and system load.

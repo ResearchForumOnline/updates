@@ -10,9 +10,9 @@ Find out what changed, which download applies to your device and how to try a fe
 
 | Release | What to try |
 | --- | --- |
-| [TalkToAi Code 9.9.9](https://github.com/ResearchForumOnline/TalkToAi-Code/releases/tag/v9.9.9) | In an AI Person or Agent Zero call, ask a follow-up question. The call can drop a repeated introduction while keeping your new answer. Try asking for a deliberate repeat, too. |
-| [ZMath Code 0.1.15](https://github.com/ResearchForumOnline/ZMath-Code/releases/tag/v0.1.15) | Create a game with `zmath new game MyRun`, then run `zmath play MyRun`. Press **Space** to start. For a 3D design, use `zmath new design MyVase` and export an STL or OBJ. |
-| [ZChip Auto 0.3.6](https://github.com/ResearchForumOnline/ZChip/releases/tag/v0.3.6) | Open **Ask ZChip Mind → Exact counts** to compare damaged, recovered and rejected words. A recovered word is a correction in memory. File restorations have a separate count. |
+| [TalkToAi Code 9.9.10](https://github.com/ResearchForumOnline/TalkToAi-Code/releases/tag/v9.9.10) | In **Call tools**, choose **Warm up model and voice before calling**. For a call with the microphone off, choose **Type and listen**. |
+| [ZMath Code 0.1.16](https://github.com/ResearchForumOnline/ZMath-Code/releases/tag/v0.1.16) | Run `zmath new racer MyFlight` and `zmath native-game MyFlight --check`. Try the native 3D game on Windows or export a replay frame. |
+| [ZChip Auto 0.3.7](https://github.com/ResearchForumOnline/ZChip/releases/tag/v0.3.7) | On Windows x64, right-click the tray icon and choose **Create verified ZIPs**. Drop up to eight files and press **Create ZIPs**. Each original gets a separate archive. |
 | [OpenZero 7.6.1](https://github.com/ResearchForumOnline/OpenZero/releases/tag/v7.6.1) | In the node folder run `python fit3_server.py --plan --cpu`. See how many CPUs are available and how many workers the model would use, without loading it. |
 
 ### Also available
@@ -30,6 +30,8 @@ Find out what changed, which download applies to your device and how to try a fe
 The [AgentZERO 1.3.0 source verifier](https://github.com/ResearchForumOnline/AgentZERO/tree/7724d1f098415733d4e2e36e8f7d059da6d891ff) checks the installer, archive and checksums without running the installer. Save the files from one release together. Run `python verify_openzero.py DOWNLOAD_FOLDER --min-version 7.6.1` from the verifier folder, replacing `DOWNLOAD_FOLDER` with the path to those files.
 
 ### Research and examples
+
+**When do more workers help?** Read the [ZChip adaptive worker study](https://github.com/ResearchForumOnline/research/tree/main/papers/zchip-adaptive-workers-1.0). Try the scheduling examples offline with `zmath new schedule Lab` and `zmath run Lab/team.zm`. A result of `1` means the example passed its checks on sample data. To see worker changes on your PC, create a ZIP with ZChip Auto.
 
 **What changed in the large model?** [SpectraMind-Q ZChip Fit 3](https://talktoai.org/research/spectramind-q-zchip-fit-3/) includes a free paper, a comparison of two scoring methods and a new test pair. Tuning attention added ten correct answers on 200 reused prompts. The simulated circuit scales added no further gain.
 
