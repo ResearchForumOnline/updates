@@ -10,6 +10,12 @@ ZeroThink is the AI workbench and reasoning layer for research, documents, model
 - Improved export thinking around Markdown/PDF outputs.
 - Kept the evidence graph and quantum/simulator optimisation concept scoped as a research workflow, not a claim that quantum computers understand documents.
 
+## July 2026 navigation
+
+The July 18 desktop and mobile refresh grouped Studio, ZeroKill, DNA Lab, Research & Papers, Media Lab, Agent Zero CLI, Direct Mode, Zero Library and QuantumZero on one page. Researchers could find sources, check claims and continue an edited draft in Studio. Public tools opened directly. Private workspaces still required sign-in.
+
+The [tool directory](https://zerothink.talktoai.org/tools/) listed specialist tools and account destinations. The [July 21 storage review](zmail.md) covered planning for Zmail and ZeroThink.
+
 ## Research Paper Creator Public Workflow
 
 1. collect public papers or article notes

@@ -131,6 +131,18 @@ For a design, run `zmath new design MyVase` followed by `zmath play MyVase`. Cho
 
 The [first-run guide](https://talktoai.org/first-run/) explains small and large model choices. Its browser check compares the file name and size locally. Let the app verify the contents. The [Fit 3 study](https://talktoai.org/fit-3/#study) and [public research library](https://talktoai.org/research/) are free to read. The separate [Research Archive, Volume 01](https://talktoai.org/knowledge/) offers four working papers with code and test data for US$1. [Read a free example](https://talktoai.org/knowledge/#sample).
 
+## 2026-07-21
+
+### Storage and recovery review
+
+The [Zmail review](systems/zmail.md) covered storage growth, incremental backups and disaster recovery for Zmail and ZeroThink. The review made no change to user quotas or guaranteed recovery times.
+
+## 2026-07-18
+
+### ZeroThink navigation
+
+The [ZeroThink landing page](systems/zerothink.md#july-2026-navigation) grouped tools by task and separated public tools from workspaces that require sign-in.
+
 ## 2026-07-09
 
 ### CallChat Q Call Sales and GitHub Boundary
