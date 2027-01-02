@@ -1,0 +1,61 @@
+name: Repository checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    name: Release notes and links
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Release notes and links
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+          from urllib.parse import unquote, urlsplit
+
+          root = Path.cwd().resolve()
+          pages = [p for p in root.rglob("*.md") if ".git" not in p.parts]
+          assert Path("README.md").is_file(), "Missing README"
+          checked = 0
+          for page in pages:
+              text = page.read_text(encoding="utf-8-sig")
+              assert text.strip(), f"Empty document: {page}"
+              assert not re.search(r"^(?:<<<<<<< |>>>>>>> )", text, re.M), f"Merge conflict: {page}"
+              text = re.sub(r"(?ms)^[ \t]*```[^\n]*\n.*?^[ \t]*```[ \t]*$", "", text)
+              targets = re.findall(r"""\]\(\s*(<[^>]+>|[^\s)]+)(?:\s+['"][^'"]*['"])?\s*\)""", text)
+              targets += re.findall(r"""<(?:a|img)\b[^>]*?\b(?:href|src)=["']([^"']+)["']""", text, re.I)
+              for target in targets:
+                  url = urlsplit(target.strip("<>"))
+                  if url.scheme or url.netloc or not url.path:
+                      continue
+                  base = root if url.path.startswith("/") else page.parent
+                  destination = (base / unquote(url.path.lstrip("/"))).resolve()
+                  assert destination.is_relative_to(root) and destination.exists(), f"{page.name} links to {target}"
+                  checked += 1
+          print(f"Read {len(pages)} documents and resolved {checked} local links.")
+
+          from datetime import date
+          history = Path("CHANGELOG.md").read_text()
+          days = [date.fromisoformat(s) for s in re.findall(r"^## (\d{4}-\d\d-\d\d)\b", history, re.M)]
+          assert days and days == sorted(days, reverse=True), "Changelog dates must be newest first"
+          for day in re.findall(r"CHANGELOG\.md#(\d{4}-\d\d-\d\d)", Path("README.md").read_text()):
+              assert date.fromisoformat(day) in days, f"Missing release heading: {day}"
+          PY

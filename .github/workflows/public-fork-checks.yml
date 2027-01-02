@@ -1,0 +1,75 @@
+name: Public fork checks
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/public-fork-checks.yml
+  workflow_dispatch:
+  schedule:
+    - cron: "31 6 * * 1"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: public-fork-checks
+  cancel-in-progress: true
+
+jobs:
+  unity:
+    name: PurrNet Unity manifests
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: ResearchForumOnline/PurrNetWW3Zzmath
+          ref: dev
+          persist-credentials: false
+      - name: Validate the package, project manifest and assembly definitions
+        shell: bash
+        run: |
+          python3 -I - <<'PY'
+          import json
+          from pathlib import Path
+
+          def read(file):
+              assert file.resolve().is_relative_to(Path.cwd()), file
+              return json.loads(file.read_text(encoding="utf-8-sig"))
+
+          root = Path("Assets/PurrNet")
+          package = read(root / "package.json")
+          assert package["name"] == "dev.purrnet.purrnet" and package["version"]
+          assert read(Path("Packages/manifest.json"))["dependencies"]
+          definitions = list(root.rglob("*.asmdef"))
+          assert definitions, "No assembly definitions"
+          names = [read(file)["name"] for file in definitions]
+          assert all(names) and len(set(names)) == len(names), "Empty or duplicate assembly names"
+          print(f"Verified {len(names)} Unity assembly definitions.")
+          PY
+
+  python:
+    name: RagLeap Python syntax
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: ResearchForumOnline/ragleap-core
+          ref: main
+          persist-credentials: false
+      - name: Compile source and tests without importing the repository
+        shell: bash
+        run: |
+          python3 -I - <<'PY'
+          from pathlib import Path
+
+          for directory in ("core", "channels", "tests"):
+              files = sorted(Path(directory).rglob("*.py"))
+              assert files, f"No Python files under {directory}"
+              for file in files:
+                  assert file.resolve().is_relative_to(Path.cwd()), file
+                  compile(file.read_bytes(), str(file), "exec")
+              print(f"Parsed {len(files)} files under {directory}.")
+          PY
